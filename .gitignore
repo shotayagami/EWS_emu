@@ -10,6 +10,9 @@ digital_service_catalog.local.py
 # Local scratch data not used by the application.
 area_pref_rows.txt
 
+# Writing records (sentence intents and review history) kept beside drafts.
+*.tsuzuri/
+
 # Python runtime artifacts.
 __pycache__/
 *.py[cod]
